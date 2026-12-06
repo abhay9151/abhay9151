@@ -11,7 +11,7 @@ Email Me 👉 📧 [abhay.2428cs1045@kiet.edu](mailto:abhay.2428cs1045@kiet.edu)
 - 💬 **Ask me about:** MERN Stack, Node.js, Redis, WebSocket/WebRTC, LLM Agents, RAG, C++, DSA
 - 📫 **How to reach me:** [abhay.2428cs1045@kiet.edu](mailto:abhay.2428cs1045@kiet.edu)
 - **Personal Email ->** [abhaypratapsingh10d@gmail.com](mailto:abhaypratapsingh10d@gmail.com)
-- 💻 **LeetCode ->** Thakur_Abhay (650+ Problems, Rating 1600+)
+- 💻 **LeetCode ->** Thakur_Abhay (850+ Problems, Rating 1600+)
 - 🍜 **CodeChef ->** marvick (⭐⭐)
 - 😁 **Pronouns:** He/Him
 - ⚡ **Fun fact:** I can build a full stack app, train an AI agent, and debug both with the same energy 😁🔥
